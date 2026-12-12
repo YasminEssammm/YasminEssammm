@@ -13,7 +13,7 @@
   <a href="https://x.com/XYasminEssam">
     <img src="https://skillicons.dev/icons?i=twitter" />
   </a>
-  <a href="">
+  <a href="https://www.linkedin.com/in/yasminessamm/">
     <img src="https://skillicons.dev/icons?i=linkedin" />
   </a>
 </div>
